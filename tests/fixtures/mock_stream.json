@@ -1,0 +1,10 @@
+[
+  {"type": "price_spike", "ticker": "NVDA", "value": 4.2, "timestamp": "2024-01-15T10:31:00", "volume_ratio": 5.1},
+  {"type": "news_shock", "ticker": "NVDA", "headline": "NVIDIA announces breakthrough H200 GPU allocation for major cloud providers", "sentiment": 0.78, "timestamp": "2024-01-15T10:31:15"},
+  {"type": "volume_surge", "ticker": "NVDA", "value": 5.1, "timestamp": "2024-01-15T10:32:00"},
+  {"type": "price_spike", "ticker": "AMD", "value": 2.1, "timestamp": "2024-01-15T10:35:00", "volume_ratio": 2.8},
+  {"type": "macro_shock", "ticker": "VIX", "value": 28.5, "change_pct": 18.2, "timestamp": "2024-01-15T10:38:00"},
+  {"type": "sec_filing", "ticker": "TSLA", "filing_type": "8-K", "summary": "Tesla discloses Q4 delivery numbers - beat analyst estimates by 8%", "timestamp": "2024-01-15T10:40:00"},
+  {"type": "price_spike", "ticker": "AAPL", "value": -1.8, "timestamp": "2024-01-15T10:45:00", "volume_ratio": 1.9},
+  {"type": "news_shock", "ticker": "MSFT", "headline": "Microsoft Azure growth exceeds 30% for third consecutive quarter", "sentiment": 0.65, "timestamp": "2024-01-15T10:50:00"}
+]

@@ -1,0 +1,12 @@
+position_limit_pct: 10
+portfolio_var_limit_pct: 3
+auto_execute_max_impact_usd: 250
+auto_execute_min_confidence: 0.85
+escalate_on_contradiction: true
+quiet_hours: ["22:00", "07:00"]
+watchlist:
+  - NVDA
+  - AAPL
+  - MSFT
+  - TSLA
+  - AMD
